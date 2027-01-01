@@ -57,4 +57,12 @@ Time and space follow standard notation over input size `n`. Backtracking soluti
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ASHIFx/Leetcode-JAVA-DSA-/tree/master/0141-linked-list-cycle) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ASHIFx/Leetcode-JAVA-DSA-/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ASHIFx/Leetcode-JAVA-DSA-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
