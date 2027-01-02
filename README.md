@@ -49,6 +49,7 @@ Time and space follow standard notation over input size `n`. Backtracking soluti
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ASHIFx/Leetcode-JAVA-DSA-/tree/master/0141-linked-list-cycle) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ASHIFx/Leetcode-JAVA-DSA-/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,4 +66,8 @@ Time and space follow standard notation over input size `n`. Backtracking soluti
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/ASHIFx/Leetcode-JAVA-DSA-/tree/master/0278-first-bad-version) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/ASHIFx/Leetcode-JAVA-DSA-/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
